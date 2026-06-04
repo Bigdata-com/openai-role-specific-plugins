@@ -44,6 +44,9 @@
     },
     "teams_connector": {
       "id": "connector_246af0940da3457da0e751171dc1ce60"
+    },
+    "bigdata-com": {
+      "id": "asdk_app_69491eceef3c8191beb70788b7840429"
     }
   }
 }

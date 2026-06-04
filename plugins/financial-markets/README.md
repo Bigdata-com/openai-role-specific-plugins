@@ -52,8 +52,8 @@ Public Equity Investing can use available tools when they are connected:
 
 | Source | Supported integrations | What they unlock |
 | --- | --- | --- |
-| Market and company data | FactSet, LSEG, S&P, Moody's, Morningstar, Daloopa, Quartr | Source-backed company research, market context, financial analysis, valuation, transcripts, and earnings work |
-| Research and diligence context | PitchBook, Third Bridge, Datasite, Hebbia | Additional company, industry, expert, diligence, and source-document context when available |
+| Market and company data | FactSet, LSEG, S&P, Moody's, Morningstar, Daloopa, Quartr, Bigdata.com | Source-backed company research, market context, financial analysis, valuation, transcripts, and earnings work |
+| Research and diligence context | PitchBook, Third Bridge, Datasite, Hebbia, Bigdata.com | Additional company, industry, expert, diligence, and source-document context when available |
 | Brokerage context | Alpaca | Available portfolio or market context for supported workflows |
 | Collaboration and documents | Slack, Google Drive, Gmail, Outlook Email, SharePoint, Microsoft Teams | Research inputs, source documents, internal context, and controlled handoff |
 
